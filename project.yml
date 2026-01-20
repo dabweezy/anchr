@@ -1,0 +1,31 @@
+name: ANCHR
+options:
+  bundleIdPrefix: com.anchr
+  deploymentTarget:
+    macOS: "13.0"
+  developmentLanguage: en
+targets:
+  ANCHR:
+    type: application
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources:
+      - path: .
+        excludes:
+          - "**/*.md"
+          - "Package.swift"
+          - "project.yml"
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.anchr.ANCHR
+      SWIFT_VERSION: "5.9"
+      MACOSX_DEPLOYMENT_TARGET: "13.0"
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      CODE_SIGN_STYLE: Automatic
+      CODE_SIGN_IDENTITY: "Apple Development"
+    info:
+      path: Info.plist
+      properties:
+        LSMinimumSystemVersion: "13.0"
+        NSHumanReadableCopyright: ""
+        NSPrincipalClass: NSApplication
+        NSHighResolutionCapable: true
